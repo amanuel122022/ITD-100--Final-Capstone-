@@ -1,0 +1,813 @@
+/* I keep the main design choices here so I can reuse the same colors, fonts, and spacing across every page. */
+:root {
+  /* Sets this style value for the selected element. */
+  --color-forest-green: #244A38;
+  /* Sets this style value for the selected element. */
+  --color-warm-beige: #E8DDCA;
+  /* Sets this style value for the selected element. */
+  --color-muted-gold: #C49A4A;
+  /* Sets this style value for the selected element. */
+  --color-off-white: #FAF9F6;
+  /* Sets this style value for the selected element. */
+  --color-charcoal: #252525;
+  /* Sets this style value for the selected element. */
+  --color-dark-gray: #626262;
+  /* Sets this style value for the selected element. */
+  --color-white: #FFFFFF;
+
+  /* Sets this style value for the selected element. */
+  --font-heading: Georgia, "Times New Roman", serif;
+  /* Sets this style value for the selected element. */
+  --font-body: Arial, Helvetica, sans-serif;
+
+  /* Sets this style value for the selected element. */
+  --text-h1: clamp(34px, 5vw, 48px);
+  /* Sets this style value for the selected element. */
+  --text-h2: clamp(26px, 3vw, 30px);
+  /* Sets this style value for the selected element. */
+  --text-h3: clamp(20px, 2.2vw, 22px);
+  /* Sets this style value for the selected element. */
+  --text-body: 16px;
+  /* Sets this style value for the selected element. */
+  --text-navigation: 14px;
+
+  /* Sets this style value for the selected element. */
+  --space-1: 4px;
+  /* Sets this style value for the selected element. */
+  --space-2: 8px;
+  /* Sets this style value for the selected element. */
+  --space-3: 12px;
+  /* Sets this style value for the selected element. */
+  --space-4: 16px;
+  /* Sets this style value for the selected element. */
+  --space-5: 24px;
+  /* Sets this style value for the selected element. */
+  --space-6: 32px;
+  /* Sets this style value for the selected element. */
+  --space-7: 48px;
+  /* Sets this style value for the selected element. */
+  --space-8: 64px;
+
+  /* Sets this style value for the selected element. */
+  --content-width: 1120px;
+  /* Sets this style value for the selected element. */
+  --radius-small: 8px;
+  /* Sets this style value for the selected element. */
+  --radius-medium: 14px;
+  /* Sets this style value for the selected element. */
+  --shadow-card: 0 10px 28px rgba(37, 37, 37, 0.08);
+}
+
+/*These two lines are CSS rules that help make the HomeSimple website easier to manage and navigate.*/
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+
+/* These are the basic settings for the page: no extra browser margin, a soft background, readable text, and comfortable line spacing. */
+body {
+  /* Adds space outside this element. */
+  margin: 0;
+  /* Chooses what appears behind the content. */
+  background: var(--color-off-white);
+  /* Chooses the color of the text. */
+  color: var(--color-charcoal);
+  /* Chooses the font, with backup fonts in case the first one is unavailable. */
+  font-family: var(--font-body);
+  /* Changes how large the text appears. */
+  font-size: var(--text-body);
+  /* Adds or reduces space between lines. */
+  line-height: 1.7;
+}
+
+/*The lines below rules make pictures fit the page, keep links green, change their color when hovered over, and make buttons and form fields use the same font as the rest of the website.*/
+img { display: block; max-width: 100%; }
+
+a { color: var(--color-forest-green); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:hover { color: #173426; }
+
+button, input, textarea { font: inherit; }
+
+
+/* This keeps the content centered and stops it from spreading too far across a large monitor. */
+.container {
+  /* Sets how wide this element should be. */
+  width: min(100% - 48px, var(--content-width));
+  /* Sets the space on the left and right sides. */
+  margin-inline: auto;
+}
+
+/*This rule limits the content width to 780 pixels so text is easier to read and does not stretch too far across the page.*/
+.narrow { max-width: 780px; }
+
+
+/* This is the hidden 'skip to content' link. It gives people using a keyboard a quicker way to reach the main part of the page. */
+.skip-link {
+  /* Sets how this element is positioned on the page. */
+  position: absolute;
+  /* Moves a positioned element down from its top reference point. */
+  top: 8px;
+  /* Moves a positioned element in from the left. */
+  left: 8px;
+  /* Decides which element sits on top when items overlap. */
+  z-index: 1000;
+  /* Adds room inside the border, around the content. */
+  padding: 10px 14px;
+  /* Moves or changes the shape of the element without changing the normal document flow. */
+  transform: translateY(-150%);
+  /* Chooses what appears behind the content. */
+  background: var(--color-white);
+  /* Chooses the color of the text. */
+  color: var(--color-forest-green);
+  /* Draws a line around the element. */
+  border: 2px solid var(--color-forest-green);
+  /* Rounds the corners. */
+  border-radius: var(--radius-small);
+}
+.skip-link:focus { transform: translateY(0); }
+
+
+/* This outline helps keyboard users see exactly which link or control they are on. */
+:focus-visible {
+  /* Adds a visible ring around the element, often to show keyboard focus. */
+  outline: 3px solid var(--color-muted-gold);
+  /* Controls how far the outline sits from the element. */
+  outline-offset: 4px;
+}
+
+
+/* This is the dark green bar at the top of each page, with a little shadow underneath. */
+.site-header {
+  /* Sets how this element is positioned on the page. */
+  position: relative;
+  /* Decides which element sits on top when items overlap. */
+  z-index: 10;
+  /* Chooses what appears behind the content. */
+  background: var(--color-forest-green);
+  /* Chooses the color of the text. */
+  color: var(--color-white);
+  /* Adds a soft shadow to give the element some depth. */
+  box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+
+/* I use flexbox here to keep the logo on one side and the page links on the other. */
+.header-inner {
+  /* Makes sure the element is at least this tall. */
+  min-height: 82px;
+  /* Tells the browser how to arrange this element and its children. */
+  display: flex;
+  /* Lines up the items across the opposite direction of the main layout. */
+  align-items: center;
+  /* Sets how items are spaced along the main direction. */
+  justify-content: space-between;
+  /* Sets the space between items without adding space inside them. */
+  gap: var(--space-5);
+}
+
+
+/* These settings give the Home Simple name its larger, serif look and keep it on one line. */
+.site-logo {
+  /* Chooses the color of the text. */
+  color: var(--color-white);
+  /* Chooses the font, with backup fonts in case the first one is unavailable. */
+  font-family: var(--font-heading);
+  /* Changes how large the text appears. */
+  font-size: 27px;
+  /* Makes the text lighter or heavier. */
+  font-weight: 700;
+  /* Adds or removes text decoration, such as an underline. */
+  text-decoration: none;
+  /* Adjusts how close together the letters sit. */
+  letter-spacing: -.5px;
+  /* Decides whether the text can break onto another line. */
+  white-space: nowrap;
+}
+.site-logo span { color: #E8DDCA; }
+
+
+/* This lays the navigation links out in a row and removes the bullets and extra spacing that lists normally have. */
+.site-nav ul {
+  /* Tells the browser how to arrange this element and its children. */
+  display: flex;
+  /* Lets items wrap onto another line if there is not enough room. */
+  flex-wrap: wrap;
+  /* Sets how items are spaced along the main direction. */
+  justify-content: flex-end;
+  /* Lines up the items across the opposite direction of the main layout. */
+  align-items: center;
+  /* Sets the space between items without adding space inside them. */
+  gap: 5px;
+  /* Adds space outside this element. */
+  margin: 0;
+  /* Adds room inside the border, around the content. */
+  padding: 0;
+  /* Controls the bullets or numbering shown beside list items. */
+  list-style: none;
+}
+
+/* These rules make the page links easy to read and give each one a comfortable clickable area. */
+.site-nav a {
+  /* Tells the browser how to arrange this element and its children. */
+  display: block;
+  /* Adds room inside the border, around the content. */
+  padding: 10px 11px;
+  /* Rounds the corners. */
+  border-radius: 6px;
+  /* Chooses the color of the text. */
+  color: var(--color-white);
+  /* Changes how large the text appears. */
+  font-size: var(--text-navigation);
+  /* Makes the text lighter or heavier. */
+  font-weight: 600;
+  /* Adds or removes text decoration, such as an underline. */
+  text-decoration: none;
+  /* Makes changes to selected properties happen gradually instead of all at once. */
+  transition: background-color .2s ease, color .2s ease;
+}
+.site-nav a:hover,
+
+/* These settings give the selected elements their layout and appearance. */
+.site-nav a[aria-current="page"] {
+  /* Chooses what appears behind the content. */
+  background: rgba(255,255,255,.14);
+  /* Chooses the color of the text. */
+  color: var(--color-white);
+}
+.site-nav a:focus-visible { outline-color: var(--color-warm-beige); }
+
+
+/* This is the welcome area at the top of the homepage. The extra space and blended background help it stand apart from the rest of the page. */
+.hero {
+  /* Adds room inside the border, around the content. */
+  padding: 76px 0;
+  /* Chooses what appears behind the content. */
+  background: linear-gradient(115deg, var(--color-warm-beige), #F4EFE6 65%, #E9EDE5);
+  /* Decides whether extra content is shown or clipped at the edges. */
+  overflow: hidden;
+}
+
+/* The grid places the welcome text and its image or GIF side by side on wider screens. */
+.hero-grid {
+  /* Tells the browser how to arrange this element and its children. */
+  display: grid;
+  /* Sets how many columns the grid has and how wide they are. */
+  grid-template-columns: 1fr 1fr;
+  /* Lines up the items across the opposite direction of the main layout. */
+  align-items: center;
+  /* Sets the space between items without adding space inside them. */
+  gap: 42px;
+}
+
+/* This is the small label above a heading. The letter spacing and uppercase style make it feel like a section marker. */
+.eyebrow {
+  /* Adds space outside this element. */
+  margin: 0 0 12px;
+  /* Chooses the color of the text. */
+  color: var(--color-forest-green);
+  /* Changes how large the text appears. */
+  font-size: 12px;
+  /* Makes the text lighter or heavier. */
+  font-weight: 700;
+  /* Adjusts how close together the letters sit. */
+  letter-spacing: 1.8px;
+  /* Adds or reduces space between lines. */
+  line-height: 1.4;
+  /* Changes the text to the requested letter case. */
+  text-transform: uppercase;
+}
+
+/* These shared settings keep all three heading sizes in the same font family and give them consistent line spacing. */
+h1, h2, h3 {
+  /* Leaves room above this element. */
+  margin-top: 0;
+  /* Chooses the color of the text. */
+  color: var(--color-charcoal);
+  /* Chooses the font, with backup fonts in case the first one is unavailable. */
+  font-family: var(--font-heading);
+  /* Adds or reduces space between lines. */
+  line-height: 1.2;
+}
+h1 { margin-bottom: 20px; font-size: var(--text-h1); }
+h1 span { color: var(--color-forest-green); }
+h2 { margin-bottom: 16px; font-size: var(--text-h2); }
+h3 { margin-bottom: 10px; font-size: var(--text-h3); }
+p { margin: 0 0 16px; }
+.hero-text { max-width: 590px; margin-bottom: 28px; color: #454545; font-size: 18px; }
+
+
+/* Anything using the button class gets the site's green button style, with centered text and rounded corners. */
+.button {
+  /* Tells the browser how to arrange this element and its children. */
+  display: inline-flex;
+  /* Lines up the items across the opposite direction of the main layout. */
+  align-items: center;
+  /* Sets how items are spaced along the main direction. */
+  justify-content: center;
+  /* Makes sure the element is at least this tall. */
+  min-height: 48px;
+  /* Adds room inside the border, around the content. */
+  padding: 12px 22px;
+  /* Draws a line around the element. */
+  border: 2px solid var(--color-forest-green);
+  /* Rounds the corners. */
+  border-radius: var(--radius-small);
+  /* Chooses what appears behind the content. */
+  background: var(--color-forest-green);
+  /* Chooses the color of the text. */
+  color: var(--color-white);
+  /* Changes how large the text appears. */
+  font-size: 16px;
+  /* Makes the text lighter or heavier. */
+  font-weight: 600;
+  /* Sets where the text sits horizontally. */
+  text-align: center;
+  /* Adds or removes text decoration, such as an underline. */
+  text-decoration: none;
+  /* Changes the pointer to show that this element can be clicked. */
+  cursor: pointer;
+  /* Makes changes to selected properties happen gradually instead of all at once. */
+  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+
+/* On hover, the button lifts slightly and darkens, giving visitors a small visual response. */
+.button:hover {
+  /* Moves or changes the shape of the element without changing the normal document flow. */
+  transform: translateY(-2px);
+  /* Chooses what appears behind the content. */
+  background: #173426;
+  /* Chooses the color of the text. */
+  color: var(--color-white);
+  /* Adds a soft shadow to give the element some depth. */
+  box-shadow: 0 6px 16px rgba(36,74,56,.2);
+}
+
+
+/* This creates the rounded frame around the homepage picture or animated GIF. */
+.hero-media {
+  /* Decides whether extra content is shown or clipped at the edges. */
+  overflow: hidden;
+  /* Draws a line around the element. */
+  border: 1px solid rgba(36,74,56,.14);
+  /* Rounds the corners. */
+  border-radius: var(--radius-medium);
+  /* Chooses what appears behind the content. */
+  background: #DDE7D9;
+  /* Adds a soft shadow to give the element some depth. */
+  box-shadow: var(--shadow-card);
+}
+
+/* The image fills the frame without being stretched out of shape. */
+.hero-media img {
+  /* Tells the browser how to arrange this element and its children. */
+  display: block;
+  /* Sets how wide this element should be. */
+  width: 100%;
+  /* Sets how tall this element should be. */
+  height: auto;
+  /* Keeps the element close to this width-to-height shape. */
+  aspect-ratio: 3 / 2;
+  /* Decides how the image is cropped or fitted inside its space. */
+  object-fit: cover;
+}
+
+.section { padding: var(--space-8) 0; }
+.intro-section { text-align: center; }
+.intro-section p:last-child { color: var(--color-dark-gray); }
+.section-tint { background: #F0EADF; }
+
+/* This puts the section heading and its short description next to each other on wider screens. */
+.section-heading {
+  /* Tells the browser how to arrange this element and its children. */
+  display: flex;
+  /* Lines up the items across the opposite direction of the main layout. */
+  align-items: end;
+  /* Sets how items are spaced along the main direction. */
+  justify-content: space-between;
+  /* Sets the space between items without adding space inside them. */
+  gap: 30px;
+  /* Leaves room below this element. */
+  margin-bottom: 30px;
+}
+.section-heading > p { max-width: 390px; margin-bottom: 5px; color: var(--color-dark-gray); }
+
+.card-grid { display: grid; gap: 24px; }
+.card-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* These shared styles give resource and information cards a white background, soft border, rounded corners, and a light shadow. */
+.resource-card, .info-card {
+  /* Decides whether extra content is shown or clipped at the edges. */
+  overflow: hidden;
+  /* Draws a line around the element. */
+  border: 1px solid rgba(36,74,56,.12);
+  /* Rounds the corners. */
+  border-radius: var(--radius-medium);
+  /* Chooses what appears behind the content. */
+  background: var(--color-white);
+  /* Adds a soft shadow to give the element some depth. */
+  box-shadow: 0 4px 14px rgba(37,37,37,.04);
+  /* Makes changes to selected properties happen gradually instead of all at once. */
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+/* When a visitor moves over a card, it rises a little and the shadow becomes stronger. */
+.resource-card:hover, .info-card:hover {
+  /* Moves or changes the shape of the element without changing the normal document flow. */
+  transform: translateY(-4px);
+  /* Sets the color of the border. */
+  border-color: rgba(196,154,74,.7);
+  /* Adds a soft shadow to give the element some depth. */
+  box-shadow: var(--shadow-card);
+}
+
+/* This is the decorative area at the top of a card. It gives each topic a place for its color or artwork. */
+.card-art {
+  /* Sets how this element is positioned on the page. */
+  position: relative;
+  /* Makes sure the element is at least this tall. */
+  min-height: 175px;
+  /* Tells the browser how to arrange this element and its children. */
+  display: grid;
+  /* Places grid items within their spaces, both horizontally and vertically. */
+  place-items: center;
+  /* Decides whether extra content is shown or clipped at the edges. */
+  overflow: hidden;
+  /* Chooses what appears behind the content. */
+  background: #DCE6D9;
+}
+
+/* This positions the small label inside the artwork area so it stays near the top-left corner. */
+.card-art span {
+  /* Sets how this element is positioned on the page. */
+  position: absolute;
+  /* Moves a positioned element down from its top reference point. */
+  top: 14px;
+  /* Moves a positioned element in from the left. */
+  left: 16px;
+  /* Chooses the color of the text. */
+  color: rgba(36,74,56,.72);
+  /* Chooses the font, with backup fonts in case the first one is unavailable. */
+  font-family: var(--font-heading);
+  /* Changes how large the text appears. */
+  font-size: 30px;
+  /* Makes the text lighter or heavier. */
+  font-weight: 700;
+}
+/*These rules add different background colors to each topic card, set the spacing inside the cards, and style the category labels and links.*/
+.art-maintenance { background: linear-gradient(135deg, #DDE8DC, #B7CBB7); }
+.art-projects { background: linear-gradient(135deg, #F0E0C8, #D7B98B); }
+.art-learning { background: linear-gradient(135deg, #E5E1D6, #C4D1C2); }
+.art-paint { background: linear-gradient(135deg, #E9DCCB, #D4BBA1); }
+.art-garden { background: linear-gradient(135deg, #DDE8D5, #AFC5A4); }
+.art-organize { background: linear-gradient(135deg, #E9E5D9, #C9C0A9); }
+.art-floor { background: linear-gradient(135deg, #E8DDCA, #C5A984); }
+.art-clean { background: linear-gradient(135deg, #DCE7E8, #B4CCCB); }
+.art-repair { background: linear-gradient(135deg, #E8E0D2, #CBBFAD); }
+.card-content { padding: 24px; }
+.card-content p { color: var(--color-dark-gray); }
+.card-category { margin-bottom: 8px; color: var(--color-forest-green) !important; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+.text-link { display: inline-block; margin-top: 4px; font-weight: 600; text-decoration: none; }
+.text-link span { color: var(--color-muted-gold); }
+
+
+/* This panel places the checklist and its supporting text side by side when there is enough room. */
+.checklist-panel {
+  /* Tells the browser how to arrange this element and its children. */
+  display: grid;
+  /* Sets how many columns the grid has and how wide they are. */
+  grid-template-columns: 1fr 1fr;
+  /* Sets the space between items without adding space inside them. */
+  gap: 42px;
+  /* Lines up the items across the opposite direction of the main layout. */
+  align-items: center;
+  /* Adds room inside the border, around the content. */
+  padding: 36px;
+  /* Draws a line around the element. */
+  border: 1px solid #E3D7C3;
+  /* Rounds the corners. */
+  border-radius: var(--radius-medium);
+  /* Chooses what appears behind the content. */
+  background: #F3EBDD;
+}
+
+/*These rules style the checklists, add beige headings and information cards, create round icons, and arrange content into two columns.*/
+.check-list, .simple-list { margin: 0; padding-left: 20px; }
+.check-list { padding: 0; list-style: none; }
+.check-list li { padding: 10px 0; border-bottom: 1px solid rgba(36,74,56,.14); }
+.check-list label { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.check-list input { width: 19px; height: 19px; accent-color: var(--color-forest-green); }
+
+.page-hero { padding: 62px 0; background: var(--color-warm-beige); }
+.page-hero .narrow { max-width: 820px; }
+.page-hero p:last-child { max-width: 720px; margin-bottom: 0; color: #454545; font-size: 17px; }
+
+.info-card { padding: 26px; }
+.info-card p { margin-bottom: 0; color: var(--color-dark-gray); }
+.icon-mark { display: inline-grid; width: 42px; height: 42px; margin-bottom: 18px; place-items: center; border-radius: 50%; background: #E8DDCA; color: var(--color-forest-green); font-size: 23px; }
+.two-column { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: start; }
+
+/* These panels share a warm background and gold side stripe to make helpful notes easy to find. */
+.tip-panel, .contact-note, .transcript-panel {
+  /* Adds room inside the border, around the content. */
+  padding: 28px;
+  /* Draws a line around the element. */
+  border: 1px solid #DDCFB7;
+  /* Adds a left border. */
+  border-left: 5px solid var(--color-muted-gold);
+  /* Rounds the corners. */
+  border-radius: var(--radius-small);
+  /* Chooses what appears behind the content. */
+  background: #F3EBDD;
+}
+/*These rules remove extra space at the bottom of notes, make project cards equal in height, and allow card content to fill the available space.*/
+.tip-panel p:last-child, .contact-note p:last-child { margin-bottom: 0; }
+.project-grid { align-items: stretch; }
+.project-grid .resource-card { display: flex; flex-direction: column; }
+.project-grid .card-content { flex: 1; }
+
+
+/* This creates the dark green video placeholder with its message centered inside. */
+.video-placeholder {
+  /* Makes sure the element is at least this tall. */
+  min-height: 290px;
+  /* Tells the browser how to arrange this element and its children. */
+  display: flex;
+  /* Chooses whether flex items run in a row or a column. */
+  flex-direction: column;
+  /* Lines up the items across the opposite direction of the main layout. */
+  align-items: center;
+  /* Sets how items are spaced along the main direction. */
+  justify-content: center;
+  /* Adds room inside the border, around the content. */
+  padding: 30px;
+  /* Rounds the corners. */
+  border-radius: var(--radius-medium);
+  /* Chooses what appears behind the content. */
+  background: var(--color-forest-green);
+  /* Chooses the color of the text. */
+  color: var(--color-white);
+  /* Sets where the text sits horizontally. */
+  text-align: center;
+}
+.video-placeholder p { margin: 12px 0 2px; color: var(--color-white); font-family: var(--font-heading); font-size: 23px; }
+.video-placeholder span { color: #E8DDCA; font-size: 14px; }
+.play-symbol { display: grid; width: 62px; height: 62px; place-items: center; padding-left: 4px; border: 2px solid var(--color-white); border-radius: 50%; color: var(--color-white); font-size: 22px; }
+.small-note, .form-note { margin-top: 12px; color: var(--color-dark-gray); font-size: 13px; }
+.media-layout { align-items: center; }
+
+.contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; align-items: start; }
+.contact-note { margin-top: 28px; }
+.contact-form { padding: 32px; border: 1px solid rgba(36,74,56,.14); border-radius: var(--radius-medium); background: var(--color-white); box-shadow: var(--shadow-card); }
+.form-field { margin-bottom: 18px; }
+.form-field label { display: block; margin-bottom: 7px; color: var(--color-charcoal); font-weight: 600; }
+
+/* These shared styles make the text fields and message box the same width and give them a clear border. */
+.form-field input, .form-field textarea {
+  /* Sets how wide this element should be. */
+  width: 100%;
+  /* Makes sure the element is at least this tall. */
+  min-height: 46px;
+  /* Adds room inside the border, around the content. */
+  padding: 11px 13px;
+  /* Draws a line around the element. */
+  border: 1px solid #A9A9A2;
+  /* Rounds the corners. */
+  border-radius: var(--radius-small);
+  /* Chooses what appears behind the content. */
+  background: #FFF;
+  /* Chooses the color of the text. */
+  color: var(--color-charcoal);
+}
+
+/*These rules style the message box, highlight form fields when selected, and create a green footer with neatly spaced text and copyright information.*/
+.form-field textarea { min-height: 145px; resize: vertical; }
+.form-field input:focus, .form-field textarea:focus { border-color: var(--color-forest-green); outline: 2px solid rgba(36,74,56,.18); }
+
+.site-footer { padding: 34px 0; background: var(--color-forest-green); color: var(--color-white); }
+.footer-inner { display: flex; justify-content: space-between; align-items: end; gap: 30px; }
+.site-footer p { margin-bottom: 6px; color: #F0EADF; font-size: 14px; }
+.site-footer .footer-brand { color: var(--color-white); font-family: var(--font-heading); font-size: 19px; font-weight: 700; }
+.site-footer .copyright { margin: 0; text-align: right; }
+
+
+/* This section adjusts the layout for a particular screen size or accessibility preference. */
+@media (min-width: 600px) and (max-width: 899px) {
+  .container { width: min(100% - 40px, var(--content-width)); }
+  .header-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding-block: 16px; gap: 10px; }
+  .site-nav ul { justify-content: flex-start; }
+  .card-grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-grid { gap: 28px; }
+
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .contact-layout { gap: 30px; }
+}
+
+
+/* This section adjusts the layout for a particular screen size or accessibility preference. */
+@media (max-width: 599px) {
+  .container { width: min(100% - 32px, var(--content-width)); }
+  .header-inner { align-items: flex-start; flex-direction: column; padding-block: 16px; gap: 12px; }
+  .site-logo { font-size: 25px; }
+  .site-nav { width: 100%; }
+  .site-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  .site-nav li:last-child { grid-column: 1 / -1; }
+  .site-nav a { padding: 9px 8px; font-size: 13px; }
+  .hero { padding: 48px 0; }
+  .hero-grid, .two-column, .contact-layout, .checklist-panel { grid-template-columns: 1fr; }
+  .hero-grid { gap: 32px; }
+
+  .section { padding: 40px 0; }
+  .page-hero { padding: 44px 0; }
+  .card-grid.three { grid-template-columns: 1fr; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .checklist-panel { padding: 24px; gap: 20px; }
+  .contact-layout { gap: 28px; }
+  .contact-form { padding: 22px; }
+  .footer-inner { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .site-footer .copyright { text-align: left; }
+}
+
+
+/* Gallery cards and clickable thumbnail images */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.card {
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 0 20px;
+  border: 1px solid rgba(36, 74, 56, 0.14);
+  border-radius: var(--radius-medium);
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+}
+
+.card figure {
+  margin: 0 0 18px;
+}
+
+.card-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-image {
+  display: block;
+  cursor: zoom-in;
+}
+
+.gallery-image:focus-visible {
+  outline: 3px solid var(--color-muted-gold);
+  outline-offset: 4px;
+}
+
+.card figcaption {
+  padding: 12px 18px 0;
+  color: var(--color-dark-gray);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.card h3,
+.card > p {
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card > p {
+  color: var(--color-dark-gray);
+}
+
+/* CSS-only lightbox: clicking a thumbnail targets its matching overlay ID */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 24px 24px;
+  background: rgba(0, 0, 0, 0.92);
+}
+
+.lightbox:target {
+  display: flex;
+}
+
+.lightbox img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(92vw, 1200px);
+  max-height: 84vh;
+  object-fit: contain;
+  border: 3px solid var(--color-white);
+  border-radius: var(--radius-small);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 24px;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  color: var(--color-white);
+  font-size: 42px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.lightbox-close:hover {
+  color: var(--color-warm-beige);
+}
+
+/* Adjusts the gallery layout for tablets */
+@media (max-width: 899px) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Adjusts the gallery and lightbox for phones */
+@media (max-width: 599px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox {
+    padding: 56px 14px 18px;
+  }
+
+  .lightbox img {
+    max-width: 96vw;
+    max-height: 82vh;
+  }
+
+  .lightbox-close {
+    top: 8px;
+    right: 12px;
+  }
+}
+
+/* Keeps the video centered and prevents it from becoming too wide */
+.video-placeholder {
+  width: 100%;
+  max-width: 590px;
+  min-height: 0;
+  margin: 0 auto;
+  padding: 18px;
+  align-items: center;
+}
+
+/* Makes the video responsive while limiting its maximum size */
+.video-placeholder video {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* Respects visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* These accordion styles make each HomeSimple guide topic easy to open and read. */
+.offerings-accordion { display: grid; gap: 12px; max-width: 900px; margin-inline: auto; }
+.offering-item { overflow: hidden; border: 1px solid rgba(36,74,56,.18); border-radius: var(--radius-small); background: var(--color-white); box-shadow: 0 4px 14px rgba(37,37,37,.04); }
+.offering-item summary { position: relative; padding: 17px 52px 17px 20px; color: var(--color-forest-green); font-family: var(--font-heading); font-size: 20px; font-weight: 700; cursor: pointer; list-style: none; }
+.offering-item summary::-webkit-details-marker { display: none; }
+.offering-item summary::after { content: "+"; position: absolute; top: 50%; right: 20px; transform: translateY(-50%); color: var(--color-muted-gold); font-family: Arial, sans-serif; font-size: 26px; font-weight: 400; }
+.offering-item[open] summary { border-bottom: 1px solid rgba(36,74,56,.12); background: #F0EADF; }
+.offering-item[open] summary::after { content: "−"; }
+.offering-content { padding: 16px 20px 20px; }
+.offering-content p { margin: 0 0 12px; color: var(--color-dark-gray); }
+@media (max-width: 640px) {
+  .offering-item summary { padding: 15px 46px 15px 16px; font-size: 18px; }
+  .offering-content { padding: 14px 16px 18px; }
+}

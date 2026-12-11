@@ -1,0 +1,140 @@
+CAPSTONE 1 – PROPOSAL FEEDBACK LOG
+
+Project: Home Simple
+Course: ITD 110
+Professor: Dr. G
+
+Thank you for reviewing my proposal and providing feedback. I went through your suggestions and made the following adjustments:
+
+Feedback: My target audience was too broad because I described it as anyone interested in home improvement.
+
+Adjustment: I narrowed my target audience to first-time homeowners who need simple home maintenance instructions and practical improvement ideas.
+
+
+Feedback: I needed to explain whether I planned to use the CSS Design Template and identify which design ideas I would keep, change, remove, or add.
+
+Adjustment: I clarified that I chose not to use the CSS Design Template and added Keep, Change, Remove, and Add sections to explain my design decisions.
+
+
+Feedback: I needed to include the themed names alongside the regular navigation labels.
+
+Adjustment: I added themed names to all five pages, such as Welcome Center (Home), Handbook Guide (About), and Project Gallery (Gallery).
+
+Feedback: I needed to explain why I selected each color and how the colors support my website design.
+
+Adjustment: I added explanations for all six colors and described their purpose in the website's design.
+
+Feedback: I needed to include the white-on-green contrast result.
+
+Adjustment: I added the 9.94:1 contrast ratio and noted that it passes WCAG AA and AAA standards.
+
+
+Feedback: I needed to include font sizes for mobile devices and navigation links.
+
+Adjustment: I added desktop and mobile font sizes for headings, body text, navigation, links, and buttons.
+
+
+Feedback: I needed to explain why I selected Georgia and Arial.
+
+Adjustment: I explained how these fonts support readability and the professional handbook design.
+
+
+Feedback: I needed to include video transcripts, not just captions.
+
+Adjustment: I updated my plan to include transcripts for the videos on the Media page.
+
+
+Feedback: I needed to identify the tool I would use to check color contrast.
+
+Adjustment: I added the WebAIM Contrast Checker as my accessibility testing tool.
+
+...............................................................................................
+11/28/2026
+
+CAPSTONE 2 – About Page Feedback Log
+
+Feedback: Add a personal touch to the About page by explaining why I created HomeSimple. Include 2–3 sentences about my reason for making the website, next to the hero image.
+
+Adjustment: I added a short personal statement explaining that I created HomeSimple to help first-time homeowners understand home maintenance and feel more confident taking care of their homes.
+
+Feedback: The navigation labels “Welcome Center” and “Handbook Guide” are creative, but visitors may not know which page is the Home or About page. Add the plain page name, such as “Handbook Guide (About).”
+
+Adjustment: I updated the navigation labels to include the regular page names alongside the themed labels, making it clearer which page visitors are selecting.
+
+...............................................................................................
+12/05/2026
+
+Capstone 3 — Gallery page
+
+Feedback: My gallery needed more useful information and practical ideas for first-time homeowners.
+
+Adjustment: I added new topics covering home budgeting, common home problems, tools, safety, roofing, landscaping, and seasonal maintenance.
+
+Feedback: The images needed to provide more context about the projects.
+
+Adjustment: I added captions under each image to explain what the project shows and why it is useful for homeowners.
+
+Feedback: The gallery descriptions needed more details instead of only introducing the topics.
+
+Adjustment: I expanded the descriptions with practical advice about planning projects, comparing prices, identifying home problems, and maintaining a house.
+
+Feedback: The gallery could include more helpful information about homeownership beyond DIY projects.
+
+Adjustment: I added a section about keeping a home records folder with repair records, inspections, warranties, receipts, and maintenance notes.
+
+Feedback: The images should be easier for visitors to view.
+
+Adjustment: I added clickable image thumbnails that open larger versions using individual lightboxes.
+
+Feedback: The gallery needed to help first-time homeowners understand how to begin a project.
+
+Adjustment: I added a project preparation checklist and numbered project planning steps to help visitors organize their work before starting.
+
+Feedback: The website should maintain consistent navigation and accessibility.
+
+Adjustment: I maintained the navigation links, added descriptive alt text to images, kept the skip-to-main-content link, and used semantic HTML elements such as figure, figcaption, and article.
+...............................................................................................
+
+12/06/2026
+
+Capstone 4 — Media page
+
+Feedback: Add a numbered transcript below the video.
+
+Adjustment: Added a 12-step transcript explaining the bathroom renovation process.
+
+Feedback: Identify the current page in the navigation.
+
+Adjustment: Added aria-current="page" to the Learning Center link.
+
+Feedback: Make sure the logo links to index.html.
+
+Adjustment: Confirmed the logo already links to the correct page.
+
+Feedback: Add your name to the footer.
+
+Adjustment: Added “Created by Amanuel Eshete.”
+
+Feedback: Improve the video heading.
+
+Adjustment: Changed it to “Watch, get inspired and plan.”
+
+Feedback: Compress the large video and improve section spacing.
+
+Adjustment: Identified video compression and CSS spacing as remaining tasks.
+
+Feedback: Fix duplicate HTML classes and gallery lightbox issues.
+
+Adjustment: Removed duplicate class attributes and reviewed image links and lightbox IDs.
+...........................................................................................
+
+12/09/2026
+
+Capstone 5 – Final Website Feedback
+
+Feedback: The website needed an interactive offerings section, a working Netlify contact form, a thank-you page, a corrected Contact page title, HTML comments, image credits, and AI-use comments.
+
+Adjustment: I added an interactive accordion with plumbing, roofing, flooring, and painting topics. I configured the contact form using Netlify Forms and created a thanks.html confirmation page. I corrected the Contact page title to "Contact | HomeSimple" and added HTML comments explaining the purpose of different sections. I also added image credits and ChatGPT-use comments with the tool, date, and prompts where AI assisted with my code.
+
+Thank you, 
+Amanuel Eshete

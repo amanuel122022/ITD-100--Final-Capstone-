@@ -1,0 +1,86 @@
+AI Tool Used: ChatGPT by OpenAI
+
+I used ChatGPT to help me plan and create this website. It helped me organize my ideas, choose colors, plan the layout. I also used it to help me organize my capstone proposal. I reviewed the suggestions and code to better understand how the website works and how the pages connect through one CSS file.
+
+Source:** OpenAI. (2026). *ChatGPT* [AI language model]. https://chatgpt.com/
+
+
+Image Credits – HomeSimple
+Here are the six image citations:
+
+1. Cleaning: One A Cleaning. “House Cleaning Services.” One A Cleaning, https://one-acleaning.com/services/house-cleaning/. Image: https://one-acleaning.com/wp-content/uploads/2024/12/shutterstock_2479566829.jpg.
+
+2. Flooring: Jones Elite Constructions. “Types of Flooring.” Jones Elite Constructions, https://www.joneseliteconstructions.com/blog/types-of-flooring/. Image: https://www.joneseliteconstructions.com/wp-content/uploads/2025/04/Different-Types-of-Flooring.jpg.
+
+3. Landscaping: A Blade of Grass. “Best Plants for Erosion Control.” Image: https://abladeofgrass.com/wp-content/uploads/BLOG-Best-Plants-for-Erosion-Control-Mixture-inpage-01.jpg.
+
+4. Painting: Cloute Inc. “Exterior vs. Interior House Painting: What You Need to Know.” Cloute Inc., https://clouteinc.com/exterior-vs-interior-house-painting-what-you-need-to-know/. Image: https://clouteinc.com/wp-content/uploads/2025/12/Exterior-vs-Interior-House-Painting-What-You-Need-to-Know.jpg.
+
+5. Plumbing: MEP Academy. “How Your House Plumbing Works.” MEP Academy, https://mepacademy.com/how-your-house-plumbing-works/. Image: https://mepacademy.com/wp-content/uploads/2023/11/House-plumbing-diagram.png.
+
+6. Roofing & Gutters: Watkins Construction. “What Are the Different Types of Roofing Materials?” Watkins Construction, https://watkinsconstructioninc.com/what-are-the-different-types-of-roofing-materials/. Image: https://watkinsconstructioninc.com/wp-content/uploads/2023/11/What-are-the-Different-Types-of-Roofing-Materials-jpg.webp.
+
+7.First-Time Home Buyers illustration. Source: Created with OpenAI's ChatGPT (2026).
+Reference list:
+OpenAI. (2026). First-time home buyers illustration [AI-generated image]. ChatGPT. https://chatgpt.com/
+
+
+8.The Inspectors Company. (2024, November). Can I perform home evaluation on my own? https://theinspectorscompany.com/what-difference-diy-home-inspections-professional-home-inspections/
+
+9.Image URL: https://theinspectorscompany.com/wp-content/uploads/2024/11/Can-I-perform-home-evaluation-on-my-own.jpg
+
+10.Before-and-after cleaning image: Bored Panda. (2025, October). Before-and-after cleaning photos [Image].
+https://static.boredpanda.com/blog/wp-content/uploads/2025/10/68f08ef6d7af0_before-after-cleaning-photos__700.jpg
+
+11.Flooring image: Mr Sander. Before-and-after wood floor restoration [Image].
+https://www.google.com/
+https://mrsander.co.uk/wp-content/uploads/restoring-a-wood-floor-before-after-oak-plank-refinish-mr-sander.webp.webp
+
+12.Landscaping image: Before-and-after yard drainage and landscaping [Image].
+https://www.google.com/
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS61REirwVSIeX0uPMsckiQxG5f2AG9GzpbFeE6z0Ujx4zMlMwXDkcKiJk&s=10
+
+13.Painting image: Before-and-after room painting and makeover [Image].
+https://www.clare.com/blogs/articles/before-after-makeovers?srsltid=AY6E962J9FxFdDVUw9Rb2jmQOV85K-fbXBGjJE-mwwPYACXCEyJehcY3
+
+13. Roofing image: Adilay Roofing. Gallery banner [Image].
+https://res.cloudinary.com/dqj9hdrda/image/upload/f_auto,q_auto/adilayroofing/images/gallery-banner.png
+
+14.Home document storage image: BIGPONPON. Fireproof document box [Image].
+
+https://ibspot.com/
+https://images.ibspot.com/nw4siukh96li5kv1fm41fgqq79lg?width=800&height=800&format=webp
+
+15. Safety image: safety.webp
+Source: Original photograph taken by me using my phone camera.
+Creator: Amanuel Eshete.
+
+16.Tools image: tools.webp
+Source: Original photograph taken by me using my phone camera.
+Creator: Amanuel Eshete.
+
+17.Home project planning image: home-project-planning.webp
+https://www.renovare.com.au/why-is-renovation-planning-the-most-important-step/
+Direct image URL: https://www.renovare.com.au/wp-content/uploads/2019/01/planning-renovation-1024x608.jpg
+
+18.Budget image: budget.jpg
+https://www.marwoodconstruction.com/wp-content/uploads/2026/01/Creating-Your-House-Remodeling-Budget.png
+
+19.Common problems image: common-problems.webp
+https://www.facebook.com/
+https://scontent.fric1-2.fna.fbcdn.net/v/t39.99422-6/859475447_28839210399063891_4872463693458606601_n.png?stp=dst-jpg_tt6&cstp=mx1024x1536&ctp=s1024x1536&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=7mKPr_lpt9MQ7kNvwEkt-zi&_nc_oc=AdoV46k2bEPGlu6di93OOYHQWly6yMI77e0ttTuMS1yBaUaab2KCpMVR_cAWcnXTehrm6vaT2xfX2RaXqZ6acphs&_nc_zt=14&_nc_ht=scontent.fric1-2.fna&_nc_gid=dEH0xOZ8r6-8tnS2gFGpjg&_nc_ss=7b3a8&oh=00_AQUUrYm_BjlV_bZrkxhjQlh4u7gPUnO_ZYP4d_JirP2rhQ&oe=6B1BBB48
+
+20.Seasonal lawn maintenance image: seasonal_maintenance.webp
+https://www.wikilawn.com/lawn-care/
+
+<!--
+AI use: ChatGPT (OpenAI), November 26, 2026.
+Prompt: "Help me understand better the HTML class card and show. me with example."
+What I did: Used AI's suggested card structure and adapted the image path, alt text, caption, heading, and description for my HomeSimple gallery.
+-->
+
+  <!--
+AI use: ChatGPT (OpenAI), November 26, 2026.
+Prompt: "Help me understand lightbox HTML for my gallery images."
+What I did: Used AI's suggested lightbox structure for the enlarged images and close links.
+-->

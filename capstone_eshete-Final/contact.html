@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn the home maintenance basics and practical routines that help protect your home.">
+  <title>Contact | HomeSimple</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- The shared header helps visitors move between all five HomeSimple pages. -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-logo" href="index.html" aria-label="HomeSimple home">Home<span>Simple</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul>
+                <li><a href="index.html">Welcome Center (Home)</a></li>
+                <li><a href="about.html">Handbook Guide (About)</a></li>
+                <li><a href="gallery.html">Project Gallery</a></li>
+                <li><a href="media.html">Learning Center</a></li>
+                <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+  <!-- The main content explains how to contact the site and provides the message form. -->
+  <main id="main-content">
+    <!-- This page heading tells visitors what the Contact page is for. -->
+    <section class="page-hero">
+      <div class="container narrow"><p class="eyebrow">Resource Desk</p><h1>Contact HomeSimple</h1><p>Have a question or a suggestion for a future homeowner guide? Use the form below to organize your message.</p></div>
+    </section>
+    <!-- The contact section pairs topic guidance with the form. -->
+    <section class="section">
+      <div class="container contact-layout">
+        <div><p class="eyebrow">Get in touch</p><h2>What would you like to learn?</h2><p>Share a topic you would like to see covered, such as plumbing, roofing, landscaping, painting, flooring, cleaning, or renovations.</p><div class="contact-note"><h3>A helpful note</h3><p>HomeSimple provides general educational information. For urgent repairs or safety concerns, contact a qualified local professional.</p></div></div>
+      <!--
+AI Use: ChatGPT (OpenAI), December 09, 2026.
+Prompt: "Help me add a Netlify contact form to my HomeSimple website."
+What I did: Used AI assistance to understand how Netlify Forms works and added the form attributes to allow visitors to submit contact messages and receive a confirmation page.
+-->
+        <!-- Netlify detects this named form at deploy time and sends successful submissions to thanks.html. -->
+        <!-- Netlify Contact Form -->
+<form class="contact-form"
+      name="contact"
+      method="POST"
+      data-netlify="true"
+      action="thanks.html">
+
+  <input type="hidden" name="form-name" value="contact">
+
+  <div class="form-field">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+
+  <div class="form-field">
+    <label for="email">Email address</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+
+  <div class="form-field">
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" name="subject" required>
+  </div>
+
+  <div class="form-field">
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="6" required></textarea>
+  </div>
+
+  <button class="button" type="submit">Submit message</button>
+</form>
+      </div>
+    </section>
+  </main>
+   <!-- The footer provides site ownership and a consistent ending for this page. -->
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">HomeSimple — Your Home. Made Simple.</p>
+        <p>Practical home maintenance and improvement guidance for first-time homeowners.</p>
+        <p>Created by Amanuel Eshete.</p>
+      </div>
+      <p class="copyright">&copy; 2026 HomeSimple. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
